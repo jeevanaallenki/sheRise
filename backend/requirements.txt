@@ -1,0 +1,25 @@
+# Backend framework and server
+fastapi
+uvicorn[standard]
+
+# Database and ORM
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Data validation and configuration
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
+
+# Authentication and security
+PyJWT
+pwdlib[argon2]
+python-multipart
+
+# HTTP and external API integration
+httpx
+
+# Testing
+pytest
